@@ -42,6 +42,8 @@ planetes.forEach(planete=>{
     let template = `<div class="card">
         <img src="assets/${planete.image}" alt="">
         <h2>${planete.nom}</h2>
+        <h3>Distance du soleil : ${planete.distanceSoleil} km</h3>
+        <p>${planete.description}</p>
         </div>`
 // Je l'envoie dans le document là où je souhaite l'afficher
     section.innerHTML += template
