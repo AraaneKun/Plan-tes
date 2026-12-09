@@ -1,0 +1,66 @@
+[
+  {
+    "nom": "Mercure",
+    "image": "mercure.jpg",
+    "distanceSoleil": 57900000,
+    "diametre": 4879,
+    "couleur": "Gris",
+    "description": "La plus petite planète du système solaire et la plus proche du Soleil."
+  },
+  {
+    "nom": "Vénus",
+    "image": "venus.jpg",
+    "distanceSoleil": 108200000,
+    "diametre": 12104,
+    "couleur": "Jaune pâle",
+    "description": "Une planète rocheuse à l'atmosphère très dense et aux températures extrêmes."
+  },
+  {
+    "nom": "Terre",
+    "image": "terre.jpg",
+    "distanceSoleil": 149600000,
+    "diametre": 12742,
+    "couleur": "Bleu et vert",
+    "description": "Notre planète, seule planète connue à abriter la vie."
+  },
+  {
+    "nom": "Mars",
+    "image": "mars.jpg",
+    "distanceSoleil": 227900000,
+    "diametre": 6779,
+    "couleur": "Rouge",
+    "description": "Une planète rocheuse surnommée la planète rouge."
+  },
+  {
+    "nom": "Jupiter",
+    "image": "jupiter.jpg",
+    "distanceSoleil": 778500000,
+    "diametre": 139820,
+    "couleur": "Orange et blanc",
+    "description": "La plus grande planète du système solaire, célèbre pour sa Grande Tache rouge."
+  },
+  {
+    "nom": "Saturne",
+    "image": "saturne.jpg",
+    "distanceSoleil": 1434000000,
+    "diametre": 116460,
+    "couleur": "Jaune doré",
+    "description": "Une géante gazeuse connue pour son impressionnant système d'anneaux."
+  },
+  {
+    "nom": "Uranus",
+    "image": "uranus.jpg",
+    "distanceSoleil": 2871000000,
+    "diametre": 50724,
+    "couleur": "Bleu clair",
+    "description": "Une géante glacée qui tourne presque couchée sur son axe."
+  },
+  {
+    "nom": "Neptune",
+    "image": "neptune.jpg",
+    "distanceSoleil": 4495000000,
+    "diametre": 49244,
+    "couleur": "Bleu profond",
+    "description": "La planète la plus éloignée du Soleil, connue pour ses vents extrêmement puissants."
+  }
+]
